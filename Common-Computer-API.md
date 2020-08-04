@@ -2,7 +2,7 @@
 
 ## Position
 * getDimension() : number -- Gets dimension Id 
-** Not sure if this is needed
+    * Not sure if this is needed
 * getX() : number -- Gets X cords
 * getY() : number -- Gets Y cords
 * getZ() : number -- Gets Z cords
@@ -12,8 +12,8 @@
 ## Generic Rolling Stock (RollingStock)
 * getUUID() : string
 * getRollingStockType() : string
-** Not sure of the naming of the types, and maybe it should be able to be multiple types, like a locomotive and passenger car in one stock
-** Maybe this should not be there, as it would just be a shortcut to definitions.type
+    * Not sure of the naming of the types, and maybe it should be able to be multiple types, like a locomotive and passenger car in one stock
+    * Maybe this should not be there, as it would just be a shortcut to definitions.type
 * getDefinitions() : RollingStockDefinitions
 * getTrain() : Train
 
@@ -89,11 +89,11 @@ Extends RollingStock
 ## Generic Track Augment (TrackAugment)
 * getUUID() : number
 * getTrackAugmentType() : string
-** Not sure of the naming of the types
+    * Not sure of the naming of the types
 * getPosition() : Position
 * getRollingStock() : RollingStock or nil
-** Don't know if the future could bring augments that would not have stock above it
-** Maybe your would have augments that should not be able to get details of the stock?
+    * Don't know if the future could bring augments that would not have stock above it
+    * Maybe your would have augments that should not be able to get details of the stock?
 * maybe track info
 
 ## Rolling Stock Detector Augment
@@ -112,12 +112,12 @@ New augment to transmit info to passing stock
 # Generic Relay Box
 * getUUID() : number
 * getRelayBoxType() : string
-** Not sure of the naming of the types
+    * Not sure of the naming of the types
 * getPosition() : Position
 
 # Rolling Stock Relay Box
 Replacement for the remote card, but may connect to any stock
 Extends generic relay box
 * getRollingStock() : RollingStock or nil
-** Rolling stock might be out of range
+    * Rolling stock might be out of range
 
